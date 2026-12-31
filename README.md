@@ -1,53 +1,70 @@
-# 🦾 Doom AI & Dr. Doom AI — Virtual Assistant Studio
+# 🦾 Dr. Doom AI — Virtual Assistant Studio
 
-### Your Personal AI Assistant. Your Virtual Doctor. One Intelligent Platform.
+### Your Personal AI Assistant. Your Virtual Physician. One Intelligent Platform.
 
-\<p align="center">   \<b>Built & Maintained by Er. Pankaj Kumar\</b>   \<br/>   \<i>© 2026 Er. Pankaj Kumar\</i> \</p>
+<p align="center">
+  <b>Designed, Developed & Maintained by Er. Pankaj Kumar</b>
+  <br>
+  <i>© 2026 Er. Pankaj Kumar. All Rights Reserved.</i>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/AI-Powered-8A2BE2?style=for-the-badge&logo=probot&logoColor=white](https://img.shields.io/badge/AI-Powered-8A2BE2?style=for-the-badge\&logo=probot\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Google-Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white](https://img.shields.io/badge/Google-Gemini-4285F4?style=for-the-badge\&logo=google\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Python-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/Python-FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JavaScript-Frontend-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-Frontend-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Deployment-Live-success?style=for-the-badge&logo=render&logoColor=white](https://img.shields.io/badge/Deployment-Live-success?style=for-the-badge\&logo=render\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/License-MIT-green?style=for-the-badge](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/AI-Powered-8A2BE2?style=for-the-badge&logo=probot&logoColor=white" alt="AI Powered">
+  <img src="https://img.shields.io/badge/Google-Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Gemini">
+  <img src="https://img.shields.io/badge/Python-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="Python FastAPI">
+  <img src="https://img.shields.io/badge/JavaScript-Frontend-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Deployment-Render-success?style=for-the-badge&logo=render&logoColor=white" alt="Render">
+  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="MIT License">
+</p>
 
 ---
 
 ## 🌐 Live Demo
 
-\<p align="center">   \<a href="[https://dr-doom.onrender.com/](https://dr-doom.onrender.com/)">     \<img src="[https://img.shields.io/badge/🚀\_LIVE_DEMO-Launch_Doom_AI-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/🚀_LIVE_DEMO-Launch_Doom_AI-8A2BE2?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a>   \<br/>\<br/>   \<b>Experience Doom AI & Dr. Doom AI directly in your browser!\</b>   \<br/>   🔗 \<a href="[https://dr-doom.onrender.com/](https://dr-doom.onrender.com/)">[https://dr-doom.onrender.com/](https://dr-doom.onrender.com/)\</a> \</p>
+<p align="center">
+  <a href="https://dr-doom.onrender.com/">
+    <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Launch_Dr._Doom_AI-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch Dr. Doom AI">
+  </a>
+  <br><br>
+  <b>Experience Dr. Doom AI directly in your browser!</b>
+  <br>
+  <a href="https://dr-doom.onrender.com/">https://dr-doom.onrender.com/</a>
+</p>
 
 ---
 
-## 🚀 Overview
+## 🚀 About the Project
 
-**Doom AI & Dr. Doom AI** is a dual-mode, AI-powered virtual assistant platform that combines intelligent everyday conversations with a specialized virtual physician experience.
+**Dr. Doom AI — Virtual Assistant Studio** is an AI-powered virtual assistant platform developed by **Er. Pankaj Kumar**. It combines everyday AI conversations with a specialized virtual physician experience in one interactive application.
 
-The application offers two distinct AI environments:
+The platform provides two intelligent experiences:
 
-- 🧠 **Doom AI — Normal Assistant Mode:** An everyday AI companion for general conversations, answering questions, date and time assistance, jokes, and casual interactions.
-- 🩺 **Dr. Doom AI — Virtual Physician Mode:** A healthcare-oriented conversational environment featuring 19 virtual medical specialists, including a Psychologist, with individual doctor identities, customized voices, and interactive consultation interfaces.
+- 🧠 **Normal AI Assistant Mode:** An everyday AI companion for general conversations, answering questions, date and time assistance, jokes, and casual interactions.
+- 🩺 **Virtual Physician Mode:** A healthcare-oriented conversational environment featuring 19 virtual medical specialist personas, including a Psychologist, with individual doctor identities, customized voices, and interactive consultation interfaces.
 
-Designed with interactive UI, voice capabilities, and productivity tools, this platform brings multiple AI assistant experiences together in one application.
+Built with modern web technologies and Google's Gemini AI, Dr. Doom AI explores the practical applications of conversational AI, voice interaction, speech processing, and digital assistant experiences.
 
-> **One Platform. Two AI Personalities. Nineteen Virtual Specialists. Endless Possibilities.**
+> **One AI Platform. Two Experiences. Nineteen Virtual Specialists.**
 
 ## ✨ Key Features
 
-### 🧠 1. Doom AI — Normal Assistant Mode
+### 🧠 1. AI Assistant Mode
 
 Your everyday AI-powered virtual companion.
 
-- Intelligent everyday conversations.
+- Intelligent AI-powered conversations.
 - General questions and answers.
 - Date and time assistance.
 - Jokes, entertainment, and casual conversations.
 - Interactive chat experience.
 - Voice-enabled interaction.
 
-### 🩺 2. Dr. Doom AI — 19-Specialist Virtual Physician Mode
+### 🩺 2. Virtual Physician Mode — 19 Specialist Personas
 
-An interactive virtual physician environment featuring **19 specialized medical personas**, including a Psychologist.
-
-**Specialist experience:**
+An interactive virtual physician environment featuring 19 specialized medical personas, including a Psychologist.
 
 - 19 virtual medical specialist profiles.
-- Distinct doctor names and individual logos.
+- Individual doctor names and logos.
 - Dedicated specialist identities.
 - Gender-matched voice tuning.
 - Specialist-oriented conversational experiences.
@@ -65,56 +82,56 @@ Experience hands-free interaction with voice-enabled functionality.
 - Microphone-based audio fallback when browser speech recognition repeatedly fails.
 - Gemini-powered audio transcription and response workflow.
 
-### 📹 4. Live Voice & Video Call Interface
+### 📹 4. Interactive Voice & Video Call Interface
 
 An interactive consultation-style communication experience.
 
-- Live voice-call interface.
+- Voice-call interface.
 - Video-call interface.
 - Doctor-focused consultation screen.
 - Interactive call controls.
-- Designed for a more engaging virtual consultation experience.
+- Engaging virtual consultation experience.
 
-*Note: The call interface does not represent a verified connection to a licensed medical professional or a real-time clinical consultation.*
+*The interface does not represent a verified connection to a licensed medical professional.*
 
 ### 📚 5. Personal Productivity & Management
 
 Organize your AI interactions with integrated workspace features.
 
-| Feature             | Description                                        |
-| ------------------- | -------------------------------------------------- |
-| 📓 Notebook         | Maintain personal notes and important information. |
-| 📚 Library          | Organize and access saved resources.               |
-| 📅 Schedule         | Manage schedules and planned activities.           |
-| 🕘 History          | Review previous conversations.                     |
-| 💬 WhatsApp Sharing | Share supported content through WhatsApp.          |
+| Feature | Description |
+|---|---|
+| 📓 Notebook | Maintain personal notes and important information. |
+| 📚 Library | Organize and access saved resources. |
+| 📅 Schedule | Manage schedules and planned activities. |
+| 🕘 History | Review previous conversations. |
+| 💬 WhatsApp Sharing | Share supported content through WhatsApp. |
 
 ### 🎨 6. Interactive User Experience
 
 - Dual-mode assistant environment.
-- Dedicated doctor identities and branding.
+- Dedicated virtual physician identities and branding.
 - Responsive web interface.
 - Interactive voice and video call screens.
 - Integrated assistant and productivity experience.
-- Standalone frontend with embedded media assets.
+- Visual assets and interactive frontend components.
 
 ---
 
 ## 🛠️ Technology Stack
 
-| Technology         | Purpose                           |
-| ------------------ | --------------------------------- |
-| HTML5              | Application structure             |
-| CSS3               | Styling and responsive interface  |
-| JavaScript         | Frontend functionality            |
-| Python             | Backend development               |
-| FastAPI            | API and backend services          |
-| Google Gemini API  | AI-powered conversations          |
-| Speech Recognition | Voice input                       |
-| Text-to-Speech     | Spoken AI responses               |
-| Web Audio          | Microphone audio processing       |
-| Render             | Full-stack application deployment |
-| Vercel             | Static frontend hosting           |
+| Technology | Purpose |
+|---|---|
+| HTML5 | Application structure |
+| CSS3 | Styling and responsive interface |
+| JavaScript | Frontend functionality |
+| Python | Backend development |
+| FastAPI | Backend API services |
+| Google Gemini API | AI-powered conversations |
+| Speech Recognition | Voice input |
+| Text-to-Speech | Spoken AI responses |
+| Web Audio | Microphone audio processing |
+| Render | Full-stack application deployment |
+| Vercel | Static frontend hosting |
 
 ---
 
@@ -124,57 +141,52 @@ Organize your AI interactions with integrated workspace features.
 dr_doom_ai_project/
 │
 ├── index.html
-│   └── Production standalone web application
-│       └── Embedded media and frontend functionality
-│
 ├── server.py
-│   └── FastAPI backend for live Gemini API integration
-│
 ├── requirements.txt
-│   └── Python backend dependencies
-│
 ├── .env.example
-│   └── Environment variable template
-│
 ├── vercel.json
-│   └── Vercel static hosting configuration
-│
 ├── render.yaml
-│   └── Render deployment configuration
-│
 ├── .gitignore
-│   └── Files excluded from Git tracking
-│
 ├── LICENSE
-│   └── MIT License
+├── README.md
 │
 ├── tests/
 │   └── Backend regression tests
 │
-├── assets/
-│   ├── doctor_avatar.png
-│   └── doom_bg.png
-│
-└── README.md
-    └── Project documentation
+└── assets/
+    ├── doctor_avatar.png
+    └── doom_bg.png
 ```
+
+| File / Folder | Description |
+|---|---|
+| `index.html` | Main frontend application |
+| `server.py` | FastAPI backend and Gemini integration |
+| `requirements.txt` | Python dependencies |
+| `.env.example` | Environment variable template |
+| `vercel.json` | Vercel hosting configuration |
+| `render.yaml` | Render deployment configuration |
+| `.gitignore` | Git exclusion rules |
+| `tests/` | Backend regression tests |
+| `assets/` | Application images and visual resources |
+| `LICENSE` | MIT License |
 
 ---
 
 ## 💻 Installation & Local Setup
 
-Follow these steps to run Doom AI locally on your Windows PC.
+Follow these steps to run Dr. Doom AI locally on your computer.
 
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/doom-ai.git
+git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
 ```
 
 Navigate to the project directory:
 
 ```bash
-cd doom-ai
+cd YOUR_REPOSITORY
 ```
 
 ### Step 2: Install Python Dependencies
@@ -185,7 +197,7 @@ Make sure Python is installed on your system.
 py -m pip install -r requirements.txt
 ```
 
-### Step 3: Configure Gemini API
+### Step 3: Configure Google Gemini API
 
 Create a `.env` file in the root project directory.
 
@@ -198,7 +210,10 @@ PORT=8000
 
 Replace the placeholder with your actual Gemini API key.
 
-**Important:** Never expose your API key in frontend JavaScript or commit your `.env` file to GitHub.
+**Important:**
+- Never expose your API key in frontend JavaScript or HTML.
+- Never upload your `.env` file to GitHub.
+- Keep API credentials secure using environment variables.
 
 ### Step 4: Start the Backend Server
 
@@ -208,15 +223,15 @@ py server.py
 
 ### Step 5: Open the Application
 
-Visit:
+Visit the following URL in your browser:
 
 ```text
 http://localhost:8000
 ```
 
-Your Doom AI application should now be accessible locally.
+Your Dr. Doom AI application should now be accessible locally.
 
-**Voice interaction:** If browser speech recognition repeatedly fails to detect speech, the application can use its microphone audio fallback, recording up to 8 seconds and sending audio to Gemini for transcription and response generation.
+**Voice interaction:** If browser speech recognition repeatedly fails, the application can use its microphone audio fallback, recording up to 8 seconds and sending audio to Gemini for transcription and response generation.
 
 **Important:** Running `python -m http.server 8000` only serves static frontend files. It does not start the FastAPI backend or enable live Gemini API communication.
 
@@ -232,7 +247,7 @@ Execute:
 py -m unittest discover -s tests
 ```
 
-Use this command to check backend functionality and identify regressions during development.
+This command runs the available backend tests to help identify errors and regressions during development.
 
 ---
 
@@ -244,7 +259,7 @@ Render is the recommended deployment option because the included configuration s
 
 **Deployment steps:**
 
-1. Push the project to GitHub.
+1. Push your project to GitHub.
 2. Sign in to [Render](https://render.com).
 3. Select **New → Blueprint**.
 4. Connect your GitHub repository.
@@ -256,14 +271,14 @@ Render is the recommended deployment option because the included configuration s
 
 **Live Application:**
 
-🔗 [https://dr-doom.onrender.com/](https://dr-doom.onrender.com/)
+🔗 https://dr-doom.onrender.com/
 
 **Deployment benefits:**
 
 - Frontend and backend hosted together.
 - Same-origin API communication.
 - Gemini API integration.
-- Backend-powered chat responses.
+- Backend-powered AI responses.
 - Support for configured upload and streaming endpoints.
 
 ### Option 2: Deploy Frontend on Vercel
@@ -278,7 +293,7 @@ The included `vercel.json` supports static frontend hosting.
 4. Configure the project settings.
 5. Deploy the application.
 
-**Important:** Vercel's static deployment configuration does not automatically deploy the FastAPI backend. Live Gemini functionality requires a separately hosted backend and appropriate frontend API URL and CORS configuration.
+**Important:** The current Vercel configuration only serves the static frontend. It does not automatically deploy the FastAPI backend. Live Gemini functionality requires a separately hosted backend, a configured frontend API URL, and appropriate CORS settings.
 
 ---
 
@@ -353,34 +368,42 @@ Potential areas for future development:
 
 ## 👨‍💻 Developer & Project Credits
 
-\<p align="center">
-&#x20; \<b>Designed, Built & Maintained by\</b>
-&#x20; \<br/>\<br/>
-&#x20; \<h2>Er. Pankaj Kumar\</h2>
-&#x20; \<b>Software Developer | Full Stack Developer | AI Enthusiast\</b>
-&#x20; \<br/>\<br/>
-&#x20; \<a href="[https://github.com/pankajkumar952](https://github.com/pankajkumar952)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Pankaj_Kumar-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Pankaj_Kumar-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/pankaj-kumar-0b82a8238/](https://www.linkedin.com/in/pankaj-kumar-0b82a8238/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<br/>\<br/>
-&#x20; \<b>© 2026 Er. Pankaj Kumar\</b>
-&#x20; \<br/>
-&#x20; \<i>Built with innovation, creativity, and a passion for AI.\</i>
-\</p>
+<p align="center">
+  <b>Designed, Developed & Maintained by</b>
+  <br><br>
+  <h2>Er. Pankaj Kumar</h2>
+  <b>Software Developer | Full Stack Developer | AI Enthusiast</b>
+  <br><br>
+  <a href="https://github.com/pankajkumar952">
+    <img src="https://img.shields.io/badge/GitHub-Pankaj_Kumar-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/pankaj-kumar-0b82a8238/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+  </a>
+  <br><br>
+  <b>© 2026 Er. Pankaj Kumar</b>
+  <br>
+  <i>Built with innovation, creativity, and a passion for AI.</i>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<b>🦾 DOOM AI & DR. DOOM AI\</b>
-&#x20; \<br/>
-&#x20; \<i>Intelligence Meets Innovation.\</i>
-&#x20; \<br/>\<br/>
-&#x20; \<a href="[https://dr-doom.onrender.com/](https://dr-doom.onrender.com/)">
-&#x20;   \<img src="[https://img.shields.io/badge/TRY_IT_NOW-Visit_Live_Application-8A2BE2?style=for-the-badge](https://img.shields.io/badge/TRY_IT_NOW-Visit_Live_Application-8A2BE2?style=for-the-badge)" />
-&#x20; \</a>
-&#x20; \<br/>\<br/>
-&#x20; ⭐ If you like this project, consider giving it a star on GitHub!
-\</p>
+## 📜 License
+
+This project is distributed under the **MIT License**.
+
+See the [LICENSE](LICENSE) file for more information.
+
+---
+
+<p align="center">
+  <b>🦾 DR. DOOM AI</b>
+  <br>
+  <i>Intelligence Meets Innovation.</i>
+  <br><br>
+  <a href="https://dr-doom.onrender.com/">
+    <img src="https://img.shields.io/badge/TRY_IT_NOW-Visit_Live_Application-8A2BE2?style=for-the-badge" alt="Try Dr. Doom AI">
+  </a>
+  <br><br>
+  ⭐ If you like this project, consider giving it a star on GitHub!
+</p>
