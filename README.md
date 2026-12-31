@@ -2,32 +2,28 @@
 
 ### Your Personal AI Assistant. Your Virtual Doctor. One Intelligent Platform.
 
-<p align="center">
-  <b>Built & Maintained by Er. Pankaj Kumar</b>
-  <br/>
-  <i>© 2026 Er. Pankaj Kumar. All Rights Reserved.</i>
-</p>
+\<p align="center">   \<b>Built & Maintained by Er. Pankaj Kumar\</b>   \<br/>   \<i>© 2026 Er. Pankaj Kumar\</i> \</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AI-Powered-8A2BE2?style=for-the-badge&logo=probot&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google-Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-Frontend-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" />
-</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/AI-Powered-8A2BE2?style=for-the-badge&logo=probot&logoColor=white](https://img.shields.io/badge/AI-Powered-8A2BE2?style=for-the-badge\&logo=probot\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Google-Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white](https://img.shields.io/badge/Google-Gemini-4285F4?style=for-the-badge\&logo=google\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Python-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/Python-FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JavaScript-Frontend-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-Frontend-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Deployment-Live-success?style=for-the-badge&logo=render&logoColor=white](https://img.shields.io/badge/Deployment-Live-success?style=for-the-badge\&logo=render\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/License-MIT-green?style=for-the-badge](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)" /> \</p>
+
+---
+
+## 🌐 Live Demo
+
+\<p align="center">   \<a href="[https://dr-doom.onrender.com/](https://dr-doom.onrender.com/)">     \<img src="[https://img.shields.io/badge/🚀\_LIVE_DEMO-Launch_Doom_AI-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/🚀_LIVE_DEMO-Launch_Doom_AI-8A2BE2?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a>   \<br/>\<br/>   \<b>Experience Doom AI & Dr. Doom AI directly in your browser!\</b>   \<br/>   🔗 \<a href="[https://dr-doom.onrender.com/](https://dr-doom.onrender.com/)">[https://dr-doom.onrender.com/](https://dr-doom.onrender.com/)\</a> \</p>
 
 ---
 
 ## 🚀 Overview
 
-**Doom AI & Dr. Doom AI** is a dual-mode, AI-powered virtual assistant platform designed to combine everyday intelligent conversations with a specialized virtual physician experience.
+**Doom AI & Dr. Doom AI** is a dual-mode, AI-powered virtual assistant platform that combines intelligent everyday conversations with a specialized virtual physician experience.
 
-The application provides two distinct AI environments:
+The application offers two distinct AI environments:
 
-- 🧠 **Doom AI — Normal Assistant Mode:** An intelligent everyday companion for chatting, answering questions, date and time assistance, jokes, and casual conversations.
-- 🩺 **Dr. Doom AI — Virtual Physician Mode:** A specialized healthcare-oriented conversational experience featuring 19 virtual medical specialists, individual doctor identities, voice customization, and interactive consultation interfaces.
+- 🧠 **Doom AI — Normal Assistant Mode:** An everyday AI companion for general conversations, answering questions, date and time assistance, jokes, and casual interactions.
+- 🩺 **Dr. Doom AI — Virtual Physician Mode:** A healthcare-oriented conversational environment featuring 19 virtual medical specialists, including a Psychologist, with individual doctor identities, customized voices, and interactive consultation interfaces.
 
-Designed with an interactive user experience, voice capabilities, and productivity tools, the platform brings multiple virtual assistant experiences together in one application.
+Designed with interactive UI, voice capabilities, and productivity tools, this platform brings multiple AI assistant experiences together in one application.
 
 > **One Platform. Two AI Personalities. Nineteen Virtual Specialists. Endless Possibilities.**
 
@@ -49,6 +45,7 @@ Your everyday AI-powered virtual companion.
 An interactive virtual physician environment featuring **19 specialized medical personas**, including a Psychologist.
 
 **Specialist experience:**
+
 - 19 virtual medical specialist profiles.
 - Distinct doctor names and individual logos.
 - Dedicated specialist identities.
@@ -78,19 +75,19 @@ An interactive consultation-style communication experience.
 - Interactive call controls.
 - Designed for a more engaging virtual consultation experience.
 
-*Note: The call interface should not be interpreted as a verified connection to a licensed medical professional or a real-time clinical video consultation.*
+*Note: The call interface does not represent a verified connection to a licensed medical professional or a real-time clinical consultation.*
 
 ### 📚 5. Personal Productivity & Management
 
 Organize your AI interactions with integrated workspace features.
 
-| Feature | Description |
-|---|---|
-| 📓 Notebook | Maintain personal notes and important information. |
-| 📚 Library | Organize and access saved resources. |
-| 📅 Schedule | Manage schedules and planned activities. |
-| 🕘 History | Review previous conversations. |
-| 💬 WhatsApp Sharing | Share supported content through WhatsApp. |
+| Feature             | Description                                        |
+| ------------------- | -------------------------------------------------- |
+| 📓 Notebook         | Maintain personal notes and important information. |
+| 📚 Library          | Organize and access saved resources.               |
+| 📅 Schedule         | Manage schedules and planned activities.           |
+| 🕘 History          | Review previous conversations.                     |
+| 💬 WhatsApp Sharing | Share supported content through WhatsApp.          |
 
 ### 🎨 6. Interactive User Experience
 
@@ -105,19 +102,19 @@ Organize your AI interactions with integrated workspace features.
 
 ## 🛠️ Technology Stack
 
-| Technology | Purpose |
-|---|---|
-| HTML5 | Application structure |
-| CSS3 | Styling and responsive interface |
-| JavaScript | Frontend functionality |
-| Python | Backend development |
-| FastAPI | API and backend services |
-| Google Gemini API | AI-powered conversations |
-| Speech Recognition | Voice input |
-| Text-to-Speech | Spoken AI responses |
-| Web Audio | Microphone audio processing |
-| Vercel | Static frontend hosting |
-| Render | Full-stack application deployment |
+| Technology         | Purpose                           |
+| ------------------ | --------------------------------- |
+| HTML5              | Application structure             |
+| CSS3               | Styling and responsive interface  |
+| JavaScript         | Frontend functionality            |
+| Python             | Backend development               |
+| FastAPI            | API and backend services          |
+| Google Gemini API  | AI-powered conversations          |
+| Speech Recognition | Voice input                       |
+| Text-to-Speech     | Spoken AI responses               |
+| Web Audio          | Microphone audio processing       |
+| Render             | Full-stack application deployment |
+| Vercel             | Static frontend hosting           |
 
 ---
 
@@ -199,9 +196,9 @@ GEMINI_API_KEY=your_gemini_api_key_here
 PORT=8000
 ```
 
-**Important:** Replace the placeholder with your actual Gemini API key.
+Replace the placeholder with your actual Gemini API key.
 
-Never expose your API key in frontend JavaScript or commit your `.env` file to GitHub.
+**Important:** Never expose your API key in frontend JavaScript or commit your `.env` file to GitHub.
 
 ### Step 4: Start the Backend Server
 
@@ -211,7 +208,7 @@ py server.py
 
 ### Step 5: Open the Application
 
-Visit the following address in your browser:
+Visit:
 
 ```text
 http://localhost:8000
@@ -235,7 +232,7 @@ Execute:
 py -m unittest discover -s tests
 ```
 
-Use this command to check the backend functionality and identify regressions during development.
+Use this command to check backend functionality and identify regressions during development.
 
 ---
 
@@ -257,18 +254,23 @@ Render is the recommended deployment option because the included configuration s
 8. Wait for the `/health` endpoint check to pass.
 9. Open your deployed application URL.
 
-**Benefits:**
+**Live Application:**
+
+🔗 [https://dr-doom.onrender.com/](https://dr-doom.onrender.com/)
+
+**Deployment benefits:**
+
 - Frontend and backend hosted together.
 - Same-origin API communication.
 - Gemini API integration.
 - Backend-powered chat responses.
-- Support for the configured upload and streaming endpoints.
+- Support for configured upload and streaming endpoints.
 
 ### Option 2: Deploy Frontend on Vercel
 
 The included `vercel.json` supports static frontend hosting.
 
-Deployment steps:
+**Deployment steps:**
 
 1. Push the repository to GitHub.
 2. Open [Vercel](https://vercel.com).
@@ -351,38 +353,34 @@ Potential areas for future development:
 
 ## 👨‍💻 Developer & Project Credits
 
-<p align="center">
-  <b>Designed, Built & Maintained by</b>
-  <br/><br/>
-  <h2>Er. Pankaj Kumar</h2>
-  <b>Software Developer | Full Stack Developer | AI Enthusiast</b>
-  <br/><br/>
-  <a href="https://github.com/pankajkumar952">
-    <img src="https://img.shields.io/badge/GitHub-Pankaj_Kumar-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/in/pankaj-kumar-0b82a8238/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-  <br/><br/>
-  <b>© 2026 Er. Pankaj Kumar</b>
-  <br/>
-  <i>Built with innovation, creativity, and a passion for AI.</i>
-</p>
+\<p align="center">
+&#x20; \<b>Designed, Built & Maintained by\</b>
+&#x20; \<br/>\<br/>
+&#x20; \<h2>Er. Pankaj Kumar\</h2>
+&#x20; \<b>Software Developer | Full Stack Developer | AI Enthusiast\</b>
+&#x20; \<br/>\<br/>
+&#x20; \<a href="[https://github.com/pankajkumar952](https://github.com/pankajkumar952)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Pankaj_Kumar-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Pankaj_Kumar-181717?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/pankaj-kumar-0b82a8238/](https://www.linkedin.com/in/pankaj-kumar-0b82a8238/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
+&#x20; \</a>
+&#x20; \<br/>\<br/>
+&#x20; \<b>© 2026 Er. Pankaj Kumar\</b>
+&#x20; \<br/>
+&#x20; \<i>Built with innovation, creativity, and a passion for AI.\</i>
+\</p>
 
 ---
 
-## 📜 License
-
-This project is distributed under the **MIT License**.
-
-See the [LICENSE](LICENSE) file for more information.
-
----
-
-<p align="center">
-  <b>🦾 DOOM AI & DR. DOOM AI</b>
-  <br/>
-  <i>Intelligence Meets Innovation.</i>
-  <br/><br/>
-  ⭐ If you like this project, consider giving it a star on GitHub!
-</p>
+\<p align="center">
+&#x20; \<b>🦾 DOOM AI & DR. DOOM AI\</b>
+&#x20; \<br/>
+&#x20; \<i>Intelligence Meets Innovation.\</i>
+&#x20; \<br/>\<br/>
+&#x20; \<a href="[https://dr-doom.onrender.com/](https://dr-doom.onrender.com/)">
+&#x20;   \<img src="[https://img.shields.io/badge/TRY_IT_NOW-Visit_Live_Application-8A2BE2?style=for-the-badge](https://img.shields.io/badge/TRY_IT_NOW-Visit_Live_Application-8A2BE2?style=for-the-badge)" />
+&#x20; \</a>
+&#x20; \<br/>\<br/>
+&#x20; ⭐ If you like this project, consider giving it a star on GitHub!
+\</p>
